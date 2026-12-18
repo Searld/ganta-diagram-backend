@@ -22,6 +22,8 @@ public class UnauthorizedException : AppException
     }
 }
 
+
+
 public class ValidationException : AppException
 {
     public IReadOnlyDictionary<string, string[]> Errors { get; }
